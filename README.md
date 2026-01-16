@@ -5,25 +5,22 @@
 This repository demonstrates the calculation of Local Density of States (LDOS) at the edge of a semi-infinite InAs/Al full-shell hybrid nanowire under magnetic field, using [Quantica.jl](https://github.com/pablosanjose/Quantica.jl) and [FullShell.jl](https://github.com/CarlosP24/FullShell.jl). This tutorial is based on a simplified version of [FullShell.jl](https://github.com/CarlosP24/FullShell.jl), focusing on the most simple nanowire model.
 
 > A calculation like this was used for the theory figures in [Phys. Rev. Lett. 134, 206302 (2025)](https://link.aps.org/doi/10.1103/PhysRevLett.134.206302) | [arXiv:2501.05419](https://arxiv.org/abs/2501.05419)
-
-> Other relevant publications: 
+>
 > - [Phys. Rev. B 107, 155423 (2023)](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.107.155423) | [arXiv:2207.07606 (2023)](https://arxiv.org/abs/2207.07606)
 > - [Phys. Rev. B 109, 115428 (2024)](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.109.115428) | [arXiv:2312.11613 (2024)](https://arxiv.org/abs/2312.11613)
 > - [Phys. Rev. B 110, 115417 (2024)](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.110.115417) | [arXiv:2407.06330 (2024)](https://arxiv.org/abs/2407.06330)
-
 
 ## What This Calculates
 
 We compute **LDOS(ω, B)** — the local density of electronic states as a function of energy (ω) and magnetic field (B) — at the edge of a semi-infinite superconductor-semiconductor hybrid nanowire. This reveals:
 
 - **Induced superconducting gap** from the proximity effect:
-    - **Little-Parks oscillations** of the gap with magnetic flux:
+   - **Little-Parks oscillations** of the gap with magnetic flux:
 - **Field-dependent subgap structure**:
-    - **Caroli-de Gennes-Matricon bound states** (vortex-induced subgap states)
-    - **Majorana zero modes** within topological regions
+   - **Caroli-de Gennes-Matricon bound states** (vortex-induced subgap states)
+   - **Majorana zero modes** within topological regions
 
 The system: An InAs semiconductor nanowire with a thin Al superconducting shell, subject to a perpendicular magnetic field.
-
 
 ## Quick Start
 
@@ -53,12 +50,14 @@ julia --project=. -e 'using Pkg; Pkg.instantiate()'
 Open `tutorial_notebook.ipynb` in VS Code with the Julia extension.
 
 **Features**:
+
 - ✅ Step-by-step walkthrough with detailed explanations
 - ✅ All functions defined inline (no hidden code!)
 - ✅ Reduced parameters for quick execution (~1-2 minutes)
 - ✅ Interactive: modify parameters and see results immediately
 
 **System Requirements**:
+
 - Single core (no parallelization needed)
 - 4GB RAM
 - Runtime: ~1-2 minutes
@@ -70,22 +69,26 @@ Open `tutorial_notebook.ipynb` in VS Code with the Julia extension.
 **Best for**: Example of publication-quality calculation and figure generation.
 
 Run the full calculation:
+
 ```bash
 julia --project=. main.jl
 ```
 
 **Features**:
+
 - ✅ High-resolution parameter sweep (300×300 grid points)
 - ✅ Full angular momentum sectors (Z = -5 to +5)
 - ✅ Parallel execution (8 workers by default)
 - ✅ Automatic data saving and figure generation
 
 **System Requirements**:
+
 - 8+ CPU cores (adjust `addprocs(8)` in main.jl)
 - 8GB+ RAM
 - Runtime: ~1-2 minutes (depending on system)
 
 **Outputs**:
+
 - `outputs/data/ldos.jld2` — Raw LDOS data
 - `outputs/figures/ldos_heatmap.pdf` — Publication-quality figure
 
@@ -93,7 +96,7 @@ julia --project=. main.jl
 
 ## Repository Structure
 
-```
+``` git
 ├── tutorial_notebook.ipynb      # 📓 Interactive tutorial (START HERE!)
 ├── main.jl                      # 🚀 Production calculation script
 ├── src/
@@ -182,7 +185,6 @@ Key packages (automatically installed):
 
 Full dependency list in `Project.toml`.
 
-
 ## About
 
 **Author**: Carlos Payá  
@@ -193,10 +195,8 @@ Full dependency list in `Project.toml`.
 
 **Questions or issues?** Open an issue on GitHub or contact through the repository.
 
-
 ## License
 
 This project is licensed under the GNU General Public License v3.0 — see [LICENSE](LICENSE) for details.
-
 
 *This repository is a pedagogical demonstration of the computational methods from our research. For the complete analysis including experimental data fitting and parameter extraction, see [FullShell.jl](https://github.com/CarlosP24/FullShell.jl) and code repositories of each publication.*
