@@ -1,0 +1,32 @@
+# Julia
+*.jl.*.cov
+*.jl.cov
+*.jl.mem
+.julia_depot/
+
+# Data and outputs
+outputs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+*.out
+
+# Temporary files
+tmp/
+temp/
